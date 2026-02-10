@@ -33,10 +33,12 @@ nav a:focus{
 }
 
 /*Write selector/rule property to add the background image to the first div in the grid and place it in the grid. */
-.container > div:first-child{
+.container > div:first-of-type{
   grid-column: 1 / -1;
-  background-image: url("images/header.jpg");
+  background-image: url("../images/header.jpg");
   background-repeat: no-repeat;
+
+  min-height: 300px;
 }
 
 /* Steps 6 and 7: Write the selector/rule properties to  place the next five elements in the next
@@ -145,7 +147,14 @@ nav{
  /* Step 16:Write the selector/rule property to update the .text-block class */
   .text-block{
     max-height: 235px;
-    overflow: auto;
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    /* override centering so content starts at the top */
+    align-content: start;
+
+    padding: 16px;
+    box-sizing: border-box;
   }
 }
 
